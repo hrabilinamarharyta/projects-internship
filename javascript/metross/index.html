@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+    <link rel="stylesheet" href="css/style.css">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subways of Budapest</title>
+</head>
+<body>
+    <div id="mainMenu">
+        <h1>Subways of Budapest</h1>
+        <p>Player name: </p><input type="text" id="player_name" >
+        <button id="start">Start Game</button>
+        <a href="rules.html"> Rules</a><br>
+    </div>
+    <div id="wholeGame" hidden>
+        <div id="gameDIV" hidden>
+            <svg width="600" height="600" id="gameFieldBG"></svg>
+            <canvas width="600" height="600" id="linesField"></canvas>
+            <svg width="600" height="600" id="gameField"></svg>
+        </div>
+
+        <div id="rightMenus">
+            <div id="text">
+                <p id="player"></p>
+                <p id="currentMetroLine"></p> 
+            </div>
+            <div id="timerDIV" hidden><span id="timer"></span></div>
+            <div id="cardsDIV" hidden>
+                <svg width="300" height="200" id="cards" ></svg><button id="drawCard" hidden>Draw card</button></div>
+        </div>
+
+
+    </div>
+
+
+    <script src="data.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>

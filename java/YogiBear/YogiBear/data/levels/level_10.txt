@@ -1,0 +1,21 @@
+MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM
+M      B        MMMMM                  M
+M  S  MMMM        B        MMMM        M
+M    M      T             M     R      M
+M       R         MMMMMM               M
+M   B             M            T       M
+M        T            B                M
+M   MMMMM         MMMM          R      M
+M           T                  MMMMM  M
+M    R       B                T        M
+M     MMMM           MMMMMM            M
+M   B               M            T     M
+M         T         M    B             M
+M   MMMMM             MMMMM       R    M
+M        R                       B    M
+M   MMMMMM       R        MMMM         M
+M   B                 T                M
+M           MMMMM                   T  M
+M      T        B      R               M
+M   R                    MMMMM   B     M
+MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM

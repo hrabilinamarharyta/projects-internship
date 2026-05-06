@@ -1,0 +1,95 @@
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    /* background-color:#ECECEC; */
+
+}
+
+#text{
+    display: block;
+}
+
+#gameDIV{
+    position: relative;
+    width: 600px;
+    height: 600px;
+
+}
+#gameField,#linesField,#gameFieldBG{
+
+    position:absolute;
+
+    left: 0;
+    top: 0;
+    border: 2px solid #4C0E5F;
+    border-radius: 25px;
+
+}
+#wholeGame{
+    display: flex;
+    gap: 40px;
+    padding: 20px;
+}
+
+#rightMenus{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+#timerDIV{
+    text-align: center;
+
+    font-size: 60px;
+}
+
+#cardsDIV {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;   
+
+    gap: 15px;             
+}
+
+p{
+    font-size: 35px;
+}
+h1{
+    color: #4C0E5F;
+    font-size: 50px;
+}
+
+#mainMenu{
+    width: 600px;
+    background: #ECECEC;
+    display: flex;
+    align-items: center; 
+    flex-direction: column;
+    gap: 15px;
+
+}
+
+button{
+    width: 120px;         
+    height: 50px; 
+    background: #4C0E5F;
+    color: white;
+    font-size: 20px;
+    border-radius: 10px;
+    /* border: none; */
+    cursor: pointer;
+}
+input{
+    font-size: 30px;
+    border-color:#4C0E5F;
+    height: 50px;
+}
+
+a{
+    font-size: 25px;
+}

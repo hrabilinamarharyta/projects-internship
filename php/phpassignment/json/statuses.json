@@ -1,0 +1,18 @@
+[
+    {
+        "id": 0,
+        "text": "pending"
+    },
+    {
+        "id": 1,
+        "text": "reject"
+    },
+    {
+        "id": 2,
+        "text": "approved"
+    },
+    {
+        "id": 3,
+        "text": "closed"
+    }
+]
